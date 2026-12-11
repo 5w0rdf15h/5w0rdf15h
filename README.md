@@ -1,4 +1,4 @@
-<img alt="Specivo over its work graph: AI spend per agent, a meeting transcript linked to a decision and an issue, Specivo Speech transcribing two speakers, and the audit log" src="assets/header.png" width="100%">
+<img alt="Specivo, a self-hosted project tracker, wiki and AI-safe automation: AI spend per agent, a meeting transcript linked to a decision and an issue, Specivo Speech transcribing two speakers, and the audit log" src="assets/header.png" width="100%">
 
 I build [Specivo](https://specivo.io/), a self-hosted project tracker and wiki, and write small open-source tools for the Thai and Pali languages.
 
