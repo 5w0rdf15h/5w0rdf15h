@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112" role="img" aria-label="Specivo mark">
+  <title>Specivo mark</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12102e"/><stop offset="1" stop-color="#1a1745"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#43355f"/><stop offset="1" stop-color="#1d1944"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0c060"/><stop offset=".55" stop-color="#c49a3c"/><stop offset="1" stop-color="#9b87f5" stop-opacity=".7"/></linearGradient>
+  </defs>
+  <rect width="112" height="112" rx="24" fill="url(#bg)"/>
+  <path d="M56 54L88 70L56 86L24 70Z" fill="#1c1846" stroke="#6fb7b0" stroke-opacity=".8" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M56 40L88 56L56 72L24 56Z" fill="#1c1846" stroke="#9b87f5" stroke-opacity=".85" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M56 26L88 42L56 58L24 42Z" fill="url(#top)" stroke="url(#edge)" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M46 40h14M50 45h12" stroke="#c49a3c" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
